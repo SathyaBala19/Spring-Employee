@@ -1,0 +1,135 @@
+{
+  "info": {
+    "_postman_id": "a34358bf-2489-420e-8f9a-081aa85e911a",
+    "name": "rest-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54531190",
+    "_collection_link": "https://go.postman.co/collection/54531190-a34358bf-2489-420e-8f9a-081aa85e911a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "PostMethod",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\" : 1,\r\n    \"name\" : \"Rahul Sharma\",\r\n    \"email\" : \"rahul.sharma@example.com\",\r\n    \"department\" : \"Engineering\",\r\n    \"salary\" : 75000.00,\r\n    \"joinDDate\" : \"2026-07-14\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9005/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9005",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteMethod",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\" : 1,\r\n    \"name\" : \"Rahul Sharma\",\r\n    \"email\" : \"rahul.sharma@example.com\",\r\n    \"department\" : \"Engineering\",\r\n    \"salary\" : 75000.00,\r\n    \"joinDDate\" : \"2026-07-14\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9005/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9005",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetAllEmployee",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\" : 1,\r\n    \"name\" : \"Rahul Sharma\",\r\n    \"email\" : \"rahul.sharma@example.com\",\r\n    \"department\" : \"Engineering\",\r\n    \"salary\" : 75000.00,\r\n    \"joinDDate\" : \"2026-07-14\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9005/api/employees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9005",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetOneEmployee",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\" : 1,\r\n    \"name\" : \"Rahul Sharma\",\r\n    \"email\" : \"rahul.sharma@example.com\",\r\n    \"department\" : \"Engineering\",\r\n    \"salary\" : 75000.00,\r\n    \"joinDDate\" : \"2026-07-14\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9005/api/employees/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9005",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
